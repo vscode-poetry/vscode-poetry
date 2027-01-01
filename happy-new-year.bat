@@ -3,7 +3,7 @@
 8 but really, it's just an excuse
 7 utter one last time, a phrase i'm about to lose
 6 hey old friend, you loved me this year
-5 the presence of this, wish i could carry forever
+5 the presence of this, a gift i wish i could've carry forever
 4 everyone counts backwards into the future
 3 no longer stuck in the past; i'm now and i'm here
 2 one final breath in our time
