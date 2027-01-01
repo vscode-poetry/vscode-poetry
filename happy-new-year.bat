@@ -5,15 +5,17 @@
 6 hey old friend! (now's the last time i can say)
 5 yeah, we broke up this year
 4 yeah, i wish it didn't end this way
-3 hey'll tell me how sorry they are to hear
+3 they'll tell me how sorry they are to hear
 2 one final breath in our time
 1 happy new year!!
 
 words are masterful inventors of distance
 humans, slaves to arbitrary divisions of time
 inch-by-inch i've measured the difference
-between the last that was ours, and the this that is only mine
+between the last that was ours, and this, only mine
 
-i'm ignoring the years; let my first and last breath be the dividing lines
-in this life, you were flickered and arbitrarily mine
-but in the next, we'll nne undoubtedly and the whole time
+but i'm ignoring the years
+
+making my first and last breath the dividing lines
+in this life, we were flickered, you were arbitrarily mine
+but i'll pray in the next we'll be undoubtedly, the whole time
