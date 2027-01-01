@@ -15,7 +15,5 @@ inch-by-inch i've measured the difference
 between the last that was ours, and the this that is only mine
 
 i'm ignoring the years; let my first and last breath be the dividing lines
-...
-but of one thing i will be sure till i die
-in this life, you were briefly mine
-and in the next, i'll pray you are the whole time
+in this life, you were flickered and arbitrarily mine
+but in the next, we'll nne undoubtedly and the whole time
