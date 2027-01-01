@@ -13,7 +13,7 @@ but "last" is a word i'm not ready to come near
 words are inventors of distance
 and while i wish there was no difference
 i've measured, and between this and last year lie
-one hundred thousand miles
+a hundred miles between what was ours, and what is now only mine
 
 we're slaves (devotees?) to arbitrary divisions of time
 but of one thing i will be sure till i die
